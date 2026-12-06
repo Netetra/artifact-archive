@@ -1,2 +1,17 @@
+# backup
 *.FCBak
 *.blend?*
+*-backups/
+
+# manufacturing
+*.gbr
+*.drl
+production/
+fabrication-toolkit-options.json
+
+# 3dmodel
+*.step
+*.stl
+
+# cache
+fp-info-cache
