@@ -1,17 +1,20 @@
-# backup
-*.FCBak
-*.blend?*
-*-backups/
+# 3DModel
+*.step
+*.stl
 
-# manufacturing
+# FreeCAD
+*.FCBak
+
+# Blender
+*.blend?*
+
+# KiCAD
+*-backups/
+*.lck
+*.bak
+*.kicad_sch-bak
 *.gbr
 *.drl
 production/
 fabrication-toolkit-options.json
-
-# 3dmodel
-*.step
-*.stl
-
-# cache
 fp-info-cache
